@@ -1,0 +1,7 @@
+*.jld2
+*.nc
+*.png
+*.out
+*.err
+data/
+Manifest.toml
