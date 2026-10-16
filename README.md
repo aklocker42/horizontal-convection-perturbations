@@ -81,27 +81,27 @@ For Lx = Ly = 1 m these changes are algebraically identical, so the drivers here
 
 ## Data
 
-Model output is archived separately. The DOIs will be added at submission.
+The data needed to reproduce the figure and restart the runs are archived on Zenodo (DOI to be added at submission).
+The full model output (≈ 0.5 TB of slices and 3-D fields) is available from the author on request.
 
-- Figure data and final checkpoints: Zenodo, DOI to be added.
-- Full output (≈ 0.5 TB): NIRD Research Data Archive, DOI to be added.
-
-Both archives use one directory per run (`HC_reference/`, `HC_reference_warm/`, …), each holding:
+The Zenodo record has one directory per run (`HC_reference/`, `HC_reference_warm/`, …), each holding:
 
 - `budgets_v*.jld2`: domain-integrated energy budget terms.
 - `KE_integrated_v*.jld2`: volume-integrated kinetic energy.
-- `slices_v*.jld2`: sidewall slices and the zonally integrated overturning ψ(y, z).
-- `output_Hori_Conv_v*.jld2`: 3-D fields.
-- `model_checkpoint_iteration*.jld2`: the final checkpoint.
-- `SHA256SUMS`, at the archive root, with checksums for all files.
+- `model_checkpoint_iteration*.jld2`: the final checkpoint, from which the run can be restarted.
 
-To reproduce the figure, place (or symlink) the run directories under `data/` and run:
+At the top level it also has:
+
+- `series_cache.jld2`: the energy budget and overturning (max |ψ|) time series plotted in the figure.
+- `SHA256SUMS`: checksums for all files.
+
+To reproduce the figure, unpack the record into `data/` and run:
 
 ```bash
 julia --project=analysis analysis/plot_fig_bdget_1degC.jl
 ```
 
-The first call scans `budgets_v*.jld2` and `slices_v*.jld2` and caches the time series in `data/series_cache.jld2`.
+The script reads `data/series_cache.jld2`. Without that file it rebuilds the series from the budgets and slice files, which needs the full output.
 
 ## License
 
