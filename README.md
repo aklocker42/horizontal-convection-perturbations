@@ -84,7 +84,7 @@ For Lx = Ly = 1 m these changes are algebraically identical, so the drivers here
 The data needed to reproduce the figure and restart the runs are archived on Zenodo (DOI to be added at submission).
 The full model output (≈ 0.5 TB of slices and 3-D fields) is available from the author on request.
 
-The Zenodo record has one directory per run (`HC_reference/`, `HC_reference_warm/`, …), each holding:
+The Zenodo record has one tar file per run (`HC_reference.tar`, `HC_reference_warm.tar`, …), each unpacking into a directory that holds:
 
 - `budgets_v*.jld2`: domain-integrated energy budget terms.
 - `KE_integrated_v*.jld2`: volume-integrated kinetic energy.
@@ -95,7 +95,7 @@ At the top level it also has:
 - `series_cache.jld2`: the energy budget and overturning (max |ψ|) time series plotted in the figure.
 - `SHA256SUMS`: checksums for all files.
 
-To reproduce the figure, unpack the record into `data/` and run:
+To reproduce the figure, download the record into `data/`, unpack it with `for f in *.tar; do tar xf "$f"; done`, and run:
 
 ```bash
 julia --project=analysis analysis/plot_fig_bdget_1degC.jl
