@@ -10,11 +10,11 @@ non-rotating and on a β-plane, and their response to a uniform ±1 °C change i
 | Run | Description | Driver(s) |
 |---|---|---|
 | `HC_reference` | Non-rotating HC, spun up to equilibrium | `simulations/HC_reference/` |
-| `HC_reference_cool_v2` | Branch from `HC_reference`, surface T − 1 °C | `simulations/HC_reference_cool_v2/` |
-| `HC_reference_warm_v2` | Branch from `HC_reference`, surface T + 1 °C | `simulations/HC_reference_warm_v2/` |
+| `HC_reference_cool` | Branch from `HC_reference`, surface T − 1 °C | `simulations/HC_reference_cool/` |
+| `HC_reference_warm` | Branch from `HC_reference`, surface T + 1 °C | `simulations/HC_reference_warm/` |
 | `RHC_beta` | Rotating HC on a β-plane (Ro = 0.02), spun up to equilibrium | `simulations/RHC_beta/` |
-| `RHC_beta_cool_v2` | Branch from `RHC_beta`, surface T − 1 °C | `simulations/RHC_beta_cool_v2/` |
-| `RHC_beta_warm_v2` | Branch from `RHC_beta`, surface T + 1 °C | `simulations/RHC_beta_warm_v2/` |
+| `RHC_beta_cool` | Branch from `RHC_beta`, surface T − 1 °C | `simulations/RHC_beta_cool/` |
+| `RHC_beta_warm` | Branch from `RHC_beta`, surface T + 1 °C | `simulations/RHC_beta_warm/` |
 
 Common setup:
 
@@ -86,7 +86,7 @@ Model output is archived separately. The DOIs will be added at submission.
 - Figure data and final checkpoints: Zenodo, DOI to be added.
 - Full output (≈ 0.5 TB): NIRD Research Data Archive, DOI to be added.
 
-Both archives use one directory per run (`HC_reference/`, `HC_reference_warm_v2/`, …), each holding:
+Both archives use one directory per run (`HC_reference/`, `HC_reference_warm/`, …), each holding:
 
 - `budgets_v*.jld2`: domain-integrated energy budget terms.
 - `KE_integrated_v*.jld2`: volume-integrated kinetic energy.

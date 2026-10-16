@@ -20,11 +20,11 @@ data_dir = joinpath(@__DIR__, "..", "data")
 
 const runs = (
     HC_reference      = joinpath(data_dir, "HC_reference"),
-    HC_reference_warm = joinpath(data_dir, "HC_reference_warm_v2"),
-    HC_reference_cool = joinpath(data_dir, "HC_reference_cool_v2"),
+    HC_reference_warm = joinpath(data_dir, "HC_reference_warm"),
+    HC_reference_cool = joinpath(data_dir, "HC_reference_cool"),
     RHC_beta          = joinpath(data_dir, "RHC_beta"),
-    RHC_beta_warm     = joinpath(data_dir, "RHC_beta_warm_v2"),
-    RHC_beta_cool     = joinpath(data_dir, "RHC_beta_cool_v2"),
+    RHC_beta_warm     = joinpath(data_dir, "RHC_beta_warm"),
+    RHC_beta_cool     = joinpath(data_dir, "RHC_beta_cool"),
 )
 
 const cache_path = joinpath(data_dir, "series_cache.jld2")

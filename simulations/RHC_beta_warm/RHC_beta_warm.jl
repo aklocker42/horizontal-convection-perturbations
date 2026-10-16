@@ -282,7 +282,7 @@ simulation.callbacks[:progress] = Callback(progress, IterationInterval(30))
 u, v, w = model.velocities
 T       = model.tracers.T
 
-direc    = "/cluster/work/projects/nn9874k/aklocker/RHC_beta_warm_v2"
+direc    = "/cluster/work/projects/nn9874k/aklocker/RHC_beta_warm"
 mkpath(direc)
 volume   = "01"
 filename = "Hori_Conv_v" * volume
