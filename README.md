@@ -3,7 +3,9 @@
 Simulation and analysis code for laboratory-scale horizontal convection (HC) experiments,
 non-rotating and on a β-plane, and their response to a uniform ±1 °C change in surface temperature.
 
-> Manuscript: *in preparation* — citation and DOIs will be added at submission.
+> Manuscript: Klocker, A., Gayen, B., Munday, D. R., & Bhadouriya, A., *Convective threshold dynamics underpin robust weakening of the global overturning circulation* (submitted).
+>
+> Data: [doi:10.5281/zenodo.23420889](https://doi.org/10.5281/zenodo.23420889). How to cite this code: see [CITATION.cff](CITATION.cff).
 
 ## Experiments
 
@@ -81,8 +83,8 @@ For Lx = Ly = 1 m these changes are algebraically identical, so the drivers here
 
 ## Data
 
-The data needed to reproduce the figure and restart the runs are archived on Zenodo (DOI to be added at submission).
-The full model output (≈ 0.5 TB of slices and 3-D fields) is available from the author on request.
+The data needed to reproduce the figure and restart the runs are archived on Zenodo at [doi:10.5281/zenodo.23420889](https://doi.org/10.5281/zenodo.23420889).
+The full model output (≈ 0.5 TB of slices and 3-D fields) is available from the authors on request.
 
 The Zenodo record has one tar file per run (`HC_reference.tar`, `HC_reference_warm.tar`, …), each unpacking into a directory that holds:
 

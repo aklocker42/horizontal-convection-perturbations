@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software archive."
+title: "horizontal-convection-perturbations: simulation and analysis code for laboratory-scale horizontal convection perturbation experiments"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/aklocker42/horizontal-convection-perturbations"
+keywords:
+  - horizontal convection
+  - overturning circulation
+  - Oceananigans
+  - direct numerical simulation
+authors:
+  - family-names: Klocker
+    given-names: Andreas
+    affiliation: "NORCE Research AS; Bjerknes Centre for Climate Research"
+    orcid: "https://orcid.org/0000-0002-2038-7922"
+  - family-names: Gayen
+    given-names: Bishakhdatta
+    affiliation: "Indian Institute of Science Bangalore; University of Melbourne"
+    orcid: "https://orcid.org/0000-0001-6543-2590"
+  - family-names: Munday
+    given-names: Dave R.
+    affiliation: "British Antarctic Survey"
+    orcid: "https://orcid.org/0000-0003-1920-708X"
+  - family-names: Bhadouriya
+    given-names: Ankit
+    affiliation: "University of Southampton"
+    orcid: "https://orcid.org/0000-0002-5516-9626"
+references:
+  - type: dataset
+    title: "Data for \"Convective threshold dynamics underpin robust weakening of the global overturning circulation\": derived time series and final model states"
+    doi: "10.5281/zenodo.23420889"
+    authors:
+      - family-names: Klocker
+        given-names: Andreas
+      - family-names: Gayen
+        given-names: Bishakhdatta
+      - family-names: Munday
+        given-names: Dave R.
+      - family-names: Bhadouriya
+        given-names: Ankit
+    year: 2026

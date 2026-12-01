@@ -1,0 +1,17 @@
+{
+  "upload_type": "software",
+  "title": "horizontal-convection-perturbations: simulation and analysis code for \"Convective threshold dynamics underpin robust weakening of the global overturning circulation\"",
+  "description": "<p>Oceananigans.jl drivers, SLURM job scripts, pinned Julia environments and the figure script for laboratory-scale horizontal convection simulations, non-rotating (HC) and on a β-plane (RHC_beta), and their response to a uniform ±1 °C change in surface temperature. The model output needed to reproduce the figure is archived separately at https://doi.org/10.5281/zenodo.23420889.</p>",
+  "creators": [
+    {"name": "Klocker, Andreas", "affiliation": "NORCE Research AS; Bjerknes Centre for Climate Research", "orcid": "0000-0002-2038-7922"},
+    {"name": "Gayen, Bishakhdatta", "affiliation": "Indian Institute of Science Bangalore; University of Melbourne", "orcid": "0000-0001-6543-2590"},
+    {"name": "Munday, Dave R.", "affiliation": "British Antarctic Survey", "orcid": "0000-0003-1920-708X"},
+    {"name": "Bhadouriya, Ankit", "affiliation": "University of Southampton", "orcid": "0000-0002-5516-9626"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["horizontal convection", "overturning circulation", "Oceananigans", "direct numerical simulation"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.23420889", "relation": "isSupplementedBy", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}

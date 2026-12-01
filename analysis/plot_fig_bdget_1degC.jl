@@ -155,7 +155,7 @@ panels = (
 # ── Figure ───────────────────────────────────────────────────────────────────
 fig = Figure(size = (2000, 1060))
 
-col_titles = ("Destabilising (surface cooling)", "Stabilising (surface warming)")
+col_titles = ("Destabilizing (surface cooling)", "Stabilizing (surface warming)")
 row_titles = ("Non-rotating", "Rotating (β-plane)")
 perturbations = (a = "−1 °C", b = "+1 °C", c = "−1 °C", d = "+1 °C")
 positions = (a = (1, 1), b = (1, 2), c = (2, 1), d = (2, 2))
