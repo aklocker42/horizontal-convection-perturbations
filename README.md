@@ -1,11 +1,13 @@
 # horizontal-convection-perturbations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713067.svg)](https://doi.org/10.5281/zenodo.24713067)
+
 Simulation and analysis code for laboratory-scale horizontal convection (HC) experiments,
 non-rotating and on a β-plane, and their response to a uniform ±1 °C change in surface temperature.
 
 > Manuscript: Klocker, A., Gayen, B., Munday, D. R., & Bhadouriya, A., *Convective threshold dynamics underpin robust weakening of the global overturning circulation* (submitted).
 >
-> Data: [doi:10.5281/zenodo.23420889](https://doi.org/10.5281/zenodo.23420889). How to cite this code: see [CITATION.cff](CITATION.cff).
+> Data: [doi:10.5281/zenodo.23420889](https://doi.org/10.5281/zenodo.23420889). Code: [doi:10.5281/zenodo.24713067](https://doi.org/10.5281/zenodo.24713067). How to cite this code: see [CITATION.cff](CITATION.cff).
 
 ## Experiments
 

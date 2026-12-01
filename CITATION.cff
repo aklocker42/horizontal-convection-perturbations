@@ -3,6 +3,7 @@ message: "If you use this code, please cite the paper and this software archive.
 title: "horizontal-convection-perturbations: simulation and analysis code for laboratory-scale horizontal convection perturbation experiments"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24713067"
 license: MIT
 repository-code: "https://github.com/aklocker42/horizontal-convection-perturbations"
 keywords:
